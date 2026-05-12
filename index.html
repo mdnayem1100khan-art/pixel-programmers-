@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beyond GPA — শিক্ষার নতুন দিগন্ত</title>
+  <meta name="description" content="বাংলাদেশের শিক্ষার্থীদের জন্য একটি ভবিষ্যতমুখী শিক্ষা সচেতনতা প্ল্যাটফর্ম।" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="#" class="navbar__logo">Beyond GPA</a>
+      <div class="navbar__links">
+        <a href="#problems" class="navbar__link">Problems</a>
+        <a href="#solutions" class="navbar__link">Solutions</a>
+        <a href="#vision" class="navbar__link">Vision</a>
+        <a href="#tools" class="navbar__link">Tools</a>
+      </div>
+      <button class="navbar__menu-btn" id="menuBtn" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#problems" class="mobile-menu__link">Problems</a>
+    <a href="#solutions" class="mobile-menu__link">Solutions</a>
+    <a href="#vision" class="mobile-menu__link">Vision</a>
+    <a href="#tools" class="mobile-menu__link">Tools</a>
+  </div>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+      <div class="hero__grain"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow reveal-up">বাংলাদেশের শিক্ষার্থীদের বাস্তবতা</p>
+      <h1 class="hero__title reveal-up">
+        আমরা ভবিষ্যতের জন্য না,<br />
+        পরীক্ষার জন্য পড়ছি।
+      </h1>
+      <p class="hero__subtitle reveal-up">
+        শেখার পথটা অনেক আগেই পরিবর্তন হয়ে গেছে।<br />
+        কিন্তু আমাদের সিস্টেম এখনও একই জায়গায় দাঁড়িয়ে আছে।
+      </p>
+      <a href="#problems" class="hero__cta reveal-up">Explore Problems</a>
+    </div>
+    <div class="hero__scroll-hint">
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== INTRO STORY SECTION ========== -->
+  <section class="intro" id="intro">
+    <div class="intro__inner">
+      <div class="intro__visual">
+        <div class="intro__shape">
+          <div class="intro__shape-inner"></div>
+          <div class="intro__shape-ring"></div>
+        </div>
+      </div>
+      <div class="intro__text">
+        <p class="intro__line reveal-line">
+          এটা কোনো বড় বিশ্লেষণ না।
+        </p>
+        <p class="intro__line reveal-line">
+          এটা শুধু একজন শিক্ষার্থীর চোখে দেখা বাস্তবতা।
+        </p>
+        <br />
+        <p class="intro__line reveal-line">
+          আজ আমি ৫টি সমস্যা নিয়ে কথা বলব
+        </p>
+        <p class="intro__line reveal-line">
+          যেগুলো আমি নিজে অনুভব করেছি।
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROBLEM CARDS SECTION ========== -->
+  <section class="problems" id="problems">
+    <div class="problems__header">
+      <p class="problems__eyebrow reveal-up">সমস্যাগুলো</p>
+      <h2 class="problems__title reveal-up">যে বাস্তবতাগুলো আমরা<br />এড়িয়ে যাচ্ছি</h2>
+    </div>
+    <div class="problems__grid">
+
+      <div class="problem-card reveal-up" data-problem="1">
+        <span class="problem-card__number">01</span>
+        <h3 class="problem-card__title">মনোযোগ হারানো শিক্ষা</h3>
+        <p class="problem-card__desc">যেখানে শেখার আগ্রহ হারিয়ে যায় মুখস্থবিদ্যার চাপে</p>
+      </div>
+
+      <div class="problem-card reveal-up" data-problem="2">
+        <span class="problem-card__number">02</span>
+        <h3 class="problem-card__title">ক্লাসরুম থেকে বিচ্ছিন্নতা</h3>
+        <p class="problem-card__desc">শিক্ষক ও শিক্ষার্থীর মধ্যে বাড়ছে দূরত্ব, কমছে সংযোগ</p>
+      </div>
+
+      <div class="problem-card reveal-up" data-problem="3">
+        <span class="problem-card__number">03</span>
+        <h3 class="problem-card__title">বাস্তব জীবনের জন্য অপ্রস্তুতি</h3>
+        <p class="problem-card__desc">পরীক্ষায় A+ পাওয়া যায়, কিন্তু জীবনে প্রস্তুতি থাকে না</p>
+      </div>
+
+      <div class="problem-card reveal-up" data-problem="4">
+        <span class="problem-card__number">04</span>
+        <h3 class="problem-card__title">ভবিষ্যৎ প্রযুক্তি সম্পর্কে অজ্ঞতা</h3>
+        <p class="problem-card__desc">AI, ডেটা সায়েন্স — পৃথিবী এগিয়ে যাচ্ছে, আমরা পিছিয়ে</p>
+      </div>
+
+      <div class="problem-card reveal-up" data-problem="5">
+        <span class="problem-card__number">05</span>
+        <h3 class="problem-card__title">মানি ম্যানেজমেন্ট ও উদ্যোক্তা জ্ঞানের অভাব</h3>
+        <p class="problem-card__desc">আর্থিক সচেতনতা ও উদ্যোক্তা মানসিকতা শিক্ষায় অনুপস্থিত</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== TRANSITION SECTION ========== -->
+  <section class="transition-section" id="solutions">
+    <div class="transition-section__glow"></div>
+    <div class="transition-section__content">
+      <h2 class="transition-section__title reveal-up">
+        সমস্যাগুলো বাস্তব।<br />
+        কিন্তু সমাধানও সম্ভব।
+      </h2>
+      <a href="#tools" class="transition-section__cta reveal-up">সমাধান দেখুন</a>
+    </div>
+  </section>
+
+  <!-- ========== SOLUTION PREVIEW / TOOLS SECTION ========== -->
+  <section class="solutions" id="tools">
+    <div class="solutions__header">
+      <p class="solutions__eyebrow reveal-up">সমাধান</p>
+      <h2 class="solutions__title reveal-up">ভবিষ্যতের জন্য<br />যা দরকার</h2>
+    </div>
+    <div class="solutions__bento">
+
+      <div class="bento-card bento-card--large reveal-up">
+        <div class="bento-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        </div>
+        <h3 class="bento-card__title">Smart CV Builder</h3>
+        <p class="bento-card__desc">আধুনিক ও পেশাদার CV তৈরি করুন AI-এর সাহায্যে</p>
+      </div>
+
+      <div class="bento-card reveal-up">
+        <div class="bento-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <h3 class="bento-card__title">Interview Practice</h3>
+        <p class="bento-card__desc">AI-চালিত মক ইন্টারভিউ প্র্যাকটিস</p>
+      </div>
+
+      <div class="bento-card reveal-up">
+        <div class="bento-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <h3 class="bento-card__title">Focus Training</h3>
+        <p class="bento-card__desc">মনোযোগ ও উৎপাদনশীলতা বাড়ানোর সিস্টেম</p>
+      </div>
+
+      <div class="bento-card bento-card--wide reveal-up">
+        <div class="bento-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        </div>
+        <h3 class="bento-card__title">AI Learning Hub</h3>
+        <p class="bento-card__desc">ব্যক্তিগতকৃত শেখার অভিজ্ঞতা</p>
+      </div>
+
+      <div class="bento-card reveal-up">
+        <div class="bento-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        </div>
+        <h3 class="bento-card__title">Financial Literacy Lab</h3>
+        <p class="bento-card__desc">আর্থিক সচেতনতা ও পরিকল্পনা</p>
+      </div>
+
+      <div class="bento-card reveal-up">
+        <div class="bento-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        </div>
+        <h3 class="bento-card__title">Entrepreneurship Space</h3>
+        <p class="bento-card__desc">উদ্যোক্তা মানসিকতা তৈরি করুন</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== VISION SECTION ========== -->
+  <section class="vision" id="vision">
+    <div class="vision__inner">
+      <div class="vision__panel vision__panel--present">
+        <p class="vision__label reveal-up">বর্তমান</p>
+        <h3 class="vision__text reveal-up">মুখস্থ, পরীক্ষা, GPA —<br />একটি চক্রের পুনরাবৃত্তি।</h3>
+      </div>
+      <div class="vision__divider">
+        <div class="vision__divider-line"></div>
+      </div>
+      <div class="vision__panel vision__panel--future">
+        <p class="vision__label reveal-up">ভবিষ্যৎ</p>
+        <h3 class="vision__text reveal-up">দক্ষতা, সৃজনশীলতা, উদ্ভাবন —<br />একটি নতুন শুরু।</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FINAL / CLOSING SECTION ========== -->
+  <section class="finale">
+    <div class="finale__content">
+      <h2 class="finale__title reveal-up">
+        বাংলাদেশের ভবিষ্যৎ শুধু<br />
+        GPA দিয়ে তৈরি হবে না।
+      </h2>
+      <p class="finale__subtitle reveal-up">
+        এটা তৈরি হবে দক্ষতা, দিকনির্দেশনা<br />
+        এবং সুযোগ দিয়ে।
+      </p>
+      <a href="#" class="finale__cta reveal-up">Start Thinking Differently</a>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__divider"></div>
+      <div class="footer__content">
+        <div class="footer__brand">
+          <p class="footer__logo">Beyond GPA</p>
+          <p class="footer__tagline">Future of learning is not memorization. It is understanding.</p>
+        </div>
+        <div class="footer__social">
+          <a href="#" class="footer__social-link" aria-label="Twitter">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+        </div>
+      </div>
+      <p class="footer__copy">&copy; 2026 Beyond GPA. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
