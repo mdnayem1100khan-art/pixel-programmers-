@@ -20,7 +20,11 @@
     { threshold: 0.15, rootMargin: '0px 0px -60px 0px' }
   );
 
-  revealElements.forEach((el) => revealObserver.observe(el));
+  revealElements.forEach((el) => {
+    if (!el.closest('.hero')) {
+      revealObserver.observe(el);
+    }
+  });
 
   /* ---------- NAVBAR SCROLL BEHAVIOR ---------- */
   const navbar = document.getElementById('navbar');

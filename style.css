@@ -77,6 +77,14 @@ img {
   transform: translateY(0);
 }
 
+.scroll-hint.reveal {
+  transform: translateX(-50%) translateY(40px);
+}
+
+.scroll-hint.reveal.visible {
+  transform: translateX(-50%) translateY(0);
+}
+
 /* Stagger children */
 .reveal:nth-child(2) { transition-delay: 0.1s; }
 .reveal:nth-child(3) { transition-delay: 0.2s; }
