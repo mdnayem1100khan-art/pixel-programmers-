@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beyond GPA — বাংলাদেশের শিক্ষার ভবিষ্যৎ</title>
+  <meta name="description" content="Beyond GPA — a cinematic educational awareness platform reimagining the future of learning in Bangladesh.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">Beyond GPA</a>
+      <div class="nav-links">
+        <a href="#problems" class="nav-link">Problems</a>
+        <a href="#solutions" class="nav-link">Solutions</a>
+        <a href="#vision" class="nav-link">Vision</a>
+        <a href="#tools" class="nav-link">Tools</a>
+      </div>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#problems" class="mobile-nav-link">Problems</a>
+    <a href="#solutions" class="mobile-nav-link">Solutions</a>
+    <a href="#vision" class="mobile-nav-link">Vision</a>
+    <a href="#tools" class="mobile-nav-link">Tools</a>
+  </div>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="grain-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">বাংলাদেশের শিক্ষার্থীদের বাস্তবতা</p>
+      <h1 class="hero-headline reveal">
+        আমরা ভবিষ্যতের জন্য না,<br>
+        পরীক্ষার জন্য পড়ছি।
+      </h1>
+      <p class="hero-sub reveal">
+        শেখার পথটা অনেক আগেই পরিবর্তন হয়ে গেছে।<br>
+        কিন্তু আমাদের সিস্টেম এখনও একই জায়গায় দাঁড়িয়ে আছে।
+      </p>
+      <a href="#problems" class="btn-primary reveal">Explore Problems</a>
+    </div>
+    <div class="scroll-hint reveal">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== INTRO STORY ========== -->
+  <section class="intro-story" id="intro">
+    <div class="intro-inner">
+      <div class="intro-visual">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+      </div>
+      <div class="intro-text">
+        <p class="intro-line reveal">
+          এটা কোনো বড় বিশ্লেষণ না।
+        </p>
+        <p class="intro-line reveal">
+          এটা শুধু একজন শিক্ষার্থীর চোখে দেখা বাস্তবতা।
+        </p>
+        <p class="intro-line intro-line--accent reveal">
+          আজ আমি ৫টি সমস্যা নিয়ে কথা বলব<br>
+          যেগুলো আমি নিজে অনুভব করেছি।
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROBLEM CARDS ========== -->
+  <section class="problems" id="problems">
+    <div class="section-header">
+      <p class="section-eyebrow reveal">The Reality</p>
+      <h2 class="section-title reveal">সমস্যাগুলো</h2>
+    </div>
+    <div class="problems-grid">
+      <div class="problem-card reveal" data-index="01">
+        <span class="card-number">01</span>
+        <h3 class="card-title">মনোযোগ হারানো শিক্ষা</h3>
+        <p class="card-desc">যেখানে শেখার চেয়ে মুখস্থ করাটাই গুরুত্বপূর্ণ।</p>
+      </div>
+      <div class="problem-card reveal" data-index="02">
+        <span class="card-number">02</span>
+        <h3 class="card-title">ক্লাসরুম থেকে বিচ্ছিন্নতা</h3>
+        <p class="card-desc">ক্লাসরুম আর বাস্তব জীবনের মাঝে বিশাল দূরত্ব।</p>
+      </div>
+      <div class="problem-card reveal" data-index="03">
+        <span class="card-number">03</span>
+        <h3 class="card-title">বাস্তব জীবনের জন্য অপ্রস্তুতি</h3>
+        <p class="card-desc">পরীক্ষায় পাস করি, কিন্তু জীবনে প্রস্তুত নই।</p>
+      </div>
+      <div class="problem-card reveal" data-index="04">
+        <span class="card-number">04</span>
+        <h3 class="card-title">ভবিষ্যৎ প্রযুক্তি সম্পর্কে অজ্ঞতা</h3>
+        <p class="card-desc">AI, ডেটা, অটোমেশন — এগুলো সিলেবাসে নেই।</p>
+      </div>
+      <div class="problem-card reveal" data-index="05">
+        <span class="card-number">05</span>
+        <h3 class="card-title">মানি ম্যানেজমেন্ট ও উদ্যোক্তা জ্ঞানের অভাব</h3>
+        <p class="card-desc">টাকা আয় করতে শেখায় না, শুধু চাকরি খুঁজতে শেখায়।</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TRANSITION / EMOTIONAL RESET ========== -->
+  <section class="transition-section" id="transition">
+    <div class="transition-bg">
+      <div class="pulse-glow"></div>
+    </div>
+    <div class="transition-content">
+      <h2 class="transition-title reveal">
+        সমস্যাগুলো বাস্তব।<br>
+        কিন্তু সমাধানও সম্ভব।
+      </h2>
+      <a href="#solutions" class="btn-glow reveal">সমাধান দেখুন</a>
+    </div>
+  </section>
+
+  <!-- ========== SOLUTION PREVIEW ========== -->
+  <section class="solutions" id="solutions">
+    <div class="section-header">
+      <p class="section-eyebrow reveal">What We're Building</p>
+      <h2 class="section-title reveal">সমাধানের পথ</h2>
+    </div>
+    <div class="bento-grid">
+      <div class="bento-card bento-large reveal">
+        <div class="bento-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"><polyline points="14 2 14 8 20 8"><line x1="16" y1="13" x2="8" y2="13"><line x1="16" y1="17" x2="8" y2="17"><polyline points="10 9 9 9 8 9"></svg>
+        </div>
+        <h3 class="bento-title">Smart CV Builder</h3>
+        <p class="bento-desc">তোমার দক্ষতাকে পেশাদার CV-তে রূপান্তর করো।</p>
+      </div>
+      <div class="bento-card reveal">
+        <div class="bento-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></svg>
+        </div>
+        <h3 class="bento-title">Interview Practice</h3>
+        <p class="bento-desc">AI-powered mock interview দিয়ে নিজেকে প্রস্তুত করো।</p>
+      </div>
+      <div class="bento-card reveal">
+        <div class="bento-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"><polyline points="12 6 12 12 16 14"></svg>
+        </div>
+        <h3 class="bento-title">Focus Training</h3>
+        <p class="bento-desc">Pomodoro ও mindfulness দিয়ে মনোযোগ বাড়াও।</p>
+      </div>
+      <div class="bento-card bento-large reveal">
+        <div class="bento-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"><polyline points="2 17 12 22 22 17"><polyline points="2 12 12 17 22 12"></svg>
+        </div>
+        <h3 class="bento-title">AI Learning Hub</h3>
+        <p class="bento-desc">ভবিষ্যতের প্রযুক্তি শেখো — AI, Data, Automation।</p>
+      </div>
+      <div class="bento-card reveal">
+        <div class="bento-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></svg>
+        </div>
+        <h3 class="bento-title">Financial Literacy Lab</h3>
+        <p class="bento-desc">টাকা বুঝো, সঞ্চয় করো, বিনিয়োগ শেখো।</p>
+      </div>
+      <div class="bento-card reveal">
+        <div class="bento-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"><polyline points="22 4 12 14.01 9 11.01"></svg>
+        </div>
+        <h3 class="bento-title">Entrepreneurship Space</h3>
+        <p class="bento-desc">আইডিয়াকে বাস্তবে রূপ দাও — শুরু করো এখনই।</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== VISION SECTION ========== -->
+  <section class="vision" id="vision">
+    <div class="vision-inner">
+      <div class="vision-panel vision-present reveal">
+        <p class="vision-label">বর্তমান</p>
+        <h3 class="vision-text">GPA-নির্ভর মূল্যায়ন।<br>মুখস্থনির্ভর শিক্ষা।<br>ভবিষ্যৎহীন প্রস্তুতি।</h3>
+      </div>
+      <div class="vision-divider">
+        <div class="vision-line"></div>
+      </div>
+      <div class="vision-panel vision-future reveal">
+        <p class="vision-label">ভবিষ্যৎ</p>
+        <h3 class="vision-text">দক্ষতাভিত্তিক শিক্ষা।<br>বাস্তব অভিজ্ঞতা।<br>বৈশ্বিক প্রস্তুতি।</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FINAL / CINEMATIC ENDING ========== -->
+  <section class="finale" id="tools">
+    <div class="finale-content">
+      <h2 class="finale-headline reveal">
+        বাংলাদেশের ভবিষ্যৎ শুধু<br>GPA দিয়ে তৈরি হবে না।
+      </h2>
+      <p class="finale-sub reveal">
+        এটা তৈরি হবে দক্ষতা, দিকনির্দেশনা এবং সুযোগ দিয়ে।
+      </p>
+      <a href="#" class="btn-finale reveal">Start Thinking Differently</a>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <span class="footer-logo">Beyond GPA</span>
+      </div>
+      <div class="footer-line"></div>
+      <p class="footer-quote">
+        Future of learning is not memorization. It is understanding.
+      </p>
+      <div class="footer-social">
+        <a href="#" class="social-link" aria-label="Twitter">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"><rect x="2" y="9" width="4" height="12"><circle cx="4" cy="4" r="2"></svg>
+        </a>
+      </div>
+      <p class="footer-copy">&copy; 2025 Beyond GPA. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
